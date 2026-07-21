@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap");
+
+body {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  min-height: 100vh;
+  color: #f19999;
+  background-color: #f19999;
+}
+
+.main-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+/* Horizontal Marquee Container */
+.scroll-container {
+  flex-grow: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.text-row {
+  white-space: nowrap;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  background-color: #fef5ee;
+}
+
+.infinite-scroll {
+  display: flex;
+  animation: scroll 5s linear infinite;
+}
+
+.text-scroll {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.text-item {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.gif-item {
+  height: 3.5rem;
+  width: auto;
+  margin: 0 25px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* --- Main Center GIF Styling --- */
+.center-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.main-gif {
+  max-width: 80%;
+  max-height: 70vh;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  object-fit: contain;
+}
+
+/* Vertical Marquee Container */
+.vertical-scroll-container {
+  width: 200px;
+  background-color: #fef5ee;
+  overflow: hidden;
+}
+
+.vertical-infinite-scroll {
+  display: flex;
+  flex-direction: column;
+  animation: scrollVertical 25s linear infinite;
+}
+
+.vertical-text-scroll {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.vertical-text-item {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 1rem;
+  font-weight: 800;
+  margin: 30px 0;
+}
+
+.vertical-gif-item {
+  width: 120px;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+@keyframes scrollVertical {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
